@@ -2,7 +2,7 @@
 
 | Component | Type | Source | Owner | Licence | Used in |
 |---|---|---|---|---|---|
-| index.html, style.css, i18n.js | Code | Written by the author with a vibe-coding assistant (Bolt) and edited by the author | Khanbin Sim | Own work, all rights reserved | src/ |
+| index.html, style.css, i18n.js | Code | Generated in a GitHub Copilot chat session and reviewed, edited and tested by the author | Khanbin Sim | Own work, all rights reserved | src/ |
 | Text content (KK, RU, EN) | Text | Written and reviewed by the author | Khanbin Sim | Own work | src/js/i18n.js |
 | Photographs | none | not included | - | - | - |
 | Icons | none | not used | - | - | - |

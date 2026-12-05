@@ -23,7 +23,7 @@ Visitors who want to learn about Khanbin Sim: classmates, teachers, and future e
 
 ## Constraints
 - Single developer, one student.
-- Vibe-coding platform: Bolt.
+- Vibe-coding platform: GitHub Copilot (AI coding assistant used for the first version).
 - Free hosting only (InfinityFree).
 - Deadline: 6 December 2026, 23:59 (UTC+5).
 

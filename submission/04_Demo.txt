@@ -1,0 +1,4 @@
+URL: https://khanbin.freehosting.dev/
+Commit: v1.0
+Test credentials: not required (the site has no login)
+Known limitations: no photograph on the site; previous high school not named; subjects, projects and plans are short general statements; manual testing with another person and deployed-site checks are listed in docs/04_testing.md; tested in Chromium only; hosting on InfinityFree free plan (subdomain only).

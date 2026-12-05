@@ -42,7 +42,7 @@ Translations were written and reviewed by the author; no automated translation w
 | Copyright of reused material | Low | Medium | No third-party images, icons or fonts; LICENSES.md lists components |
 | False claims about achievements or plans | Medium | Medium | Only facts provided by the author are published; unverified items omitted |
 | Bias in generated text | Medium | Low | Author reviewed all generated text in all three languages |
-| Account security (GitHub, Bolt, InfinityFree) | Medium | High | Strong passwords; no credentials in repository or submission; 2FA recommended |
+| Account security (GitHub, Copilot, InfinityFree) | Medium | High | Strong passwords; no credentials in repository or submission; 2FA recommended |
 | Secrets in commit history | Low | High | No keys or passwords committed; checked with a text search before tagging |
 
 ## Contact method

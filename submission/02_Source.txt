@@ -1,0 +1,4 @@
+Repository (public): https://github.com/00061069/tsis01-24B030064
+Release tag: v1.0
+Vibe-coding platform: GitHub Copilot (AI coding assistant, chat session)
+Vibe project URL: none (the code is in the repository above)
