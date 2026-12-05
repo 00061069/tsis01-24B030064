@@ -1,0 +1,29 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language (KK / RU / EN) on every main page,high,1
+FR-02,FR,,Home page shows a short introduction of the owner,high,1
+FR-03,FR,,Page shows education: KBTU and major,high,1
+FR-04,FR,,Page shows the current course (subjects),medium,2
+FR-05,FR,,Page shows activities and interests,medium,1
+FR-06,FR,,Page shows projects (this website),medium,2
+FR-07,FR,,Page shows future plans,medium,2
+FR-08,FR,,Page shows a contact link that does not expose phone or address,high,2
+FR-09,FR,,Page shows a short privacy statement,high,2
+NFR-01,NFR,,Layout is responsive and usable at 375 px width without horizontal scrolling,high,1
+NFR-02,NFR,,Images have alt text and interactive elements are keyboard-focusable,high,2
+NFR-03,NFR,,Site publishes no personal identifiers (phone number or home address),high,2
+NFR-04,NFR,,All public assets and links use HTTPS; no secrets in repository,high,2
+NFR-05,NFR,,Site uses no external frameworks and loads only local files,medium,1
+NFR-06,NFR,,Translations are kept in one file so content changes do not touch layout code,medium,1
+NFR-07,NFR,,Page loads without JavaScript errors in all three languages,high,1
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian and html lang is ru",high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh,high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then all text is Kazakh and html lang is kk",high,1
+US-03,US,FR-01,As a visitor I want to read the site in English,high,1
+AC-03,AC,US-03,"Given the home page, When I select EN, Then all text is English and html lang is en",high,1
+US-04,US,NFR-01,As a visitor on a phone I want to read the site without sideways scrolling,high,2
+AC-04,AC,US-04,"Given a 375 px wide screen, When I open the home page, Then there is no horizontal scrolling and the language buttons are visible",high,2
+US-05,US,FR-03,As a visitor I want to see education and activities at a glance,medium,1
+AC-05,AC,US-05,"Given the home page, When I scroll, Then education, subjects, activities, projects, plans, contact and privacy sections are present",medium,1
+US-06,US,FR-08,As a visitor I want a contact link without personal data,high,2
+AC-06,AC,US-06,"Given the contact section, When I follow the link, Then it uses HTTPS and the page shows a privacy statement",high,2
