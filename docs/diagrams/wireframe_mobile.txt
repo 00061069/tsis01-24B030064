@@ -1,0 +1,19 @@
+﻿MOBILE WIREFRAME (375 px)
++-------------------------+
+| Khanbin Sim             |
+| [KK] [RU] [EN]          |
+| Education Subjects      |
+| Activities Projects     |
+| Plans Contact           |
++-------------------------+
+| [ intro card          ] |
+| [ education card      ] |
+| [ subjects card       ] |
+| [ activities card     ] |
+| [ projects card       ] |
+| [ plans card          ] |
+| [ contact card        ] |
+| [ privacy card        ] |
++-------------------------+
+| footer                  |
++-------------------------+

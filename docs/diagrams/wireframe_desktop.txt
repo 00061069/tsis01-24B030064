@@ -1,0 +1,16 @@
+﻿DESKTOP WIREFRAME (>= 800 px)
++--------------------------------------------------------------+
+| Khanbin Sim   Education Subjects Activities Projects Plans   |
+|               Contact                      [KK] [RU] [EN]    |
++--------------------------------------------------------------+
+| [ intro card                                               ] |
+| [ education card                                           ] |
+| [ subjects card                                            ] |
+| [ activities card                                          ] |
+| [ projects card                                            ] |
+| [ plans card                                               ] |
+| [ contact card (GitHub link)                               ] |
+| [ privacy card                                             ] |
++--------------------------------------------------------------+
+| footer                                                       |
++--------------------------------------------------------------+

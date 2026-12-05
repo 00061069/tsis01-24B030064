@@ -1,0 +1,20 @@
+﻿classDiagram
+  class IndexHtml {
+    +sections data-section
+    +buttons data-testid lang-kk lang-ru lang-en
+  }
+  class StyleCss {
+    +responsive layout
+    +focus styles
+  }
+  class I18nJs {
+    +translations kk ru en
+    +setLanguage(lang)
+  }
+  class LocalStorage {
+    +lang
+  }
+  IndexHtml ..> StyleCss : loads
+  IndexHtml ..> I18nJs : loads
+  I18nJs --> LocalStorage : saves/reads lang
+  I18nJs --> IndexHtml : updates text and html lang

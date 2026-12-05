@@ -1,0 +1,12 @@
+﻿sequenceDiagram
+  participant V as Visitor
+  participant P as index.html
+  participant J as i18n.js
+  participant S as localStorage
+  V->>P: Click RU button (data-testid lang-ru)
+  P->>J: setLanguage("ru")
+  J->>P: Replace data-i18n text, set html lang=ru
+  J->>S: Save lang=ru
+  V->>P: Reload page
+  J->>S: Read lang
+  J->>P: Apply Russian text
