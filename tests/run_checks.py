@@ -44,14 +44,18 @@ def main():
         record("T-02", html_lang == "ru" and html_kk == "kk" and h2_kk == "Білім",
                f"html_lang ru={html_lang} kk={html_kk}; kk education h2={h2_kk}")
 
-        # T-03 every language keeps all sections and text non-empty
+        # T-03 every language has the same keys and non-empty text
         ok = True
+        keysets = page.evaluate("Object.fromEntries(['kk','ru','en'].map(l => [l, Object.keys(translations[l]).sort()]))")
+        if not (keysets["kk"] == keysets["ru"] == keysets["en"]):
+            ok = False
         for lang in ("kk", "ru", "en"):
             page.click(f'[data-testid="lang-{lang}"]')
             for el in page.locator("[data-i18n]").all():
-                if not el.inner_text().strip():
+                text = el.inner_text().strip()
+                if not text or text == "undefined":
                     ok = False
-        record("T-03", ok, "all data-i18n elements non-empty in kk, ru, en")
+        record("T-03", ok, f"key sets equal={keysets['kk'] == keysets['ru'] == keysets['en']}; empty or undefined texts checked in kk, ru, en")
 
         # T-04 all required data-section markers exist
         found = [s for s in SECTIONS if page.locator(f'[data-section="{s}"]').count() == 1]
@@ -76,10 +80,12 @@ def main():
         missing = [i for i in imgs if not i.get_attribute("alt")]
         record("T-07", not missing, f"images={len(imgs)} without alt={len(missing)}")
 
-        # T-08 no insecure http:// asset or link references
-        src = (ROOT / "src" / "index.html").read_text(encoding="utf-8")
-        insecure = re.findall(r'(?:href|src)="http://[^"]*"', src)
-        record("T-08", not insecure, f"insecure refs={len(insecure)}")
+        # T-08 no insecure http:// references in any shipped file
+        insecure = []
+        for f in (ROOT / "src").rglob("*"):
+            if f.suffix in {".html", ".css", ".js"}:
+                insecure += [f"{f.name}" for _ in re.findall(r"http://", f.read_text(encoding="utf-8"), re.I)]
+        record("T-08", not insecure, f"insecure refs={len(insecure)} in src/")
 
         # T-09 no JavaScript errors while switching languages
         errors.clear()

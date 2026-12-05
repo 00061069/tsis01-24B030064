@@ -4,13 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Khanbin Sim</title>
-  <meta name="description" content="Personal website of Khanbin Sim, KBTU student (Computer Engineering and Software).">
+  <meta name="description" content="Personal website of Khanbin Sim, KBTU student (Computer Engineering and Software)." data-i18n-content="meta_description">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="#intro">Khanbin Sim</a>
-    <nav class="site-nav" aria-label="Main">
+    <nav class="site-nav" aria-label="Main" data-i18n-aria="nav_label">
       <a href="#education" data-i18n="nav_education">Education</a>
       <a href="#subjects" data-i18n="nav_subjects">Subjects</a>
       <a href="#activities" data-i18n="nav_activities">Activities</a>
@@ -18,7 +19,8 @@
       <a href="#plans" data-i18n="nav_plans">Plans</a>
       <a href="#contact" data-i18n="nav_contact">Contact</a>
     </nav>
-    <div class="lang-switch" role="group" aria-label="Language">
+    <div class="lang-switch" role="group" data-i18n-aria="lang_label">
+
       <button type="button" class="lang-btn" data-lang="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
       <button type="button" class="lang-btn" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
       <button type="button" class="lang-btn" data-lang="en" data-testid="lang-en" aria-pressed="false">EN</button>
@@ -71,7 +73,5 @@
   <footer class="site-footer">
     <p data-i18n="footer_text">TSIS #01, Software Engineering, KBTU.</p>
   </footer>
-
-  <script src="js/i18n.js"></script>
 </body>
 </html>

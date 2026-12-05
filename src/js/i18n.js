@@ -1,6 +1,8 @@
 const translations = {
   en: {
     title: "Khanbin Sim",
+    meta_description: "Personal website of Khanbin Sim, KBTU student (Computer Engineering and Software).",
+    nav_label: "Main", lang_label: "Language",
     nav_education: "Education", nav_subjects: "Subjects", nav_activities: "Activities",
     nav_projects: "Projects", nav_plans: "Plans", nav_contact: "Contact",
     intro_title: "Khanbin Sim",
@@ -23,6 +25,8 @@ const translations = {
   },
   ru: {
     title: "Ханбин Сим",
+    meta_description: "Личный сайт Ханбина Сима, студента KBTU (Вычислительная техника и программное обеспечение).",
+    nav_label: "Главное меню", lang_label: "Язык",
     nav_education: "Образование", nav_subjects: "Предметы", nav_activities: "Увлечения",
     nav_projects: "Проекты", nav_plans: "Планы", nav_contact: "Контакты",
     intro_title: "Ханбин Сим",
@@ -45,6 +49,8 @@ const translations = {
   },
   kk: {
     title: "Ханбин Сим",
+    meta_description: "Ханбин Симнің жеке сайты, KBTU студенті (Есептеу техникасы және бағдарламалық қамтамасыз ету).",
+    nav_label: "Негізгі мәзір", lang_label: "Тіл",
     nav_education: "Білім", nav_subjects: "Пәндер", nav_activities: "Қызығушылық",
     nav_projects: "Жобалар", nav_plans: "Жоспарлар", nav_contact: "Байланыс",
     intro_title: "Ханбин Сим",
@@ -67,6 +73,22 @@ const translations = {
   }
 };
 
+function getSavedLanguage() {
+  try {
+    return localStorage.getItem("lang");
+  } catch (e) {
+    return null;
+  }
+}
+
+function saveLanguage(lang) {
+  try {
+    localStorage.setItem("lang", lang);
+  } catch (e) {
+    // Storage blocked: the choice applies for this page view only.
+  }
+}
+
 function setLanguage(lang) {
   const dict = translations[lang];
   if (!dict) return;
@@ -75,14 +97,20 @@ function setLanguage(lang) {
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     el.textContent = dict[el.dataset.i18n];
   });
+  document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+    el.setAttribute("aria-label", dict[el.dataset.i18nAria]);
+  });
+  document.querySelectorAll("[data-i18n-content]").forEach((el) => {
+    el.setAttribute("content", dict[el.dataset.i18nContent]);
+  });
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
   });
-  localStorage.setItem("lang", lang);
+  saveLanguage(lang);
 }
 
 document.querySelectorAll(".lang-btn").forEach((btn) => {
   btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
 });
 
-setLanguage(localStorage.getItem("lang") || "en");
+setLanguage(getSavedLanguage() || "en");
