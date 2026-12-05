@@ -1,0 +1,98 @@
+:root {
+  --bg: #f7f7f5;
+  --text: #222;
+  --muted: #555;
+  --accent: #1d5fa8;
+  --card: #fff;
+  --border: #ddd;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  overflow-wrap: anywhere;
+}
+
+img { max-width: 100%; height: auto; }
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+}
+
+.brand { font-weight: 700; color: var(--text); text-decoration: none; }
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+}
+
+.site-nav a { color: var(--accent); text-decoration: none; }
+.site-nav a:hover, .site-nav a:focus { text-decoration: underline; }
+
+.lang-switch { display: flex; gap: 0.25rem; }
+
+.lang-btn {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: var(--card);
+  color: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lang-btn[aria-pressed="true"] { background: var(--accent); color: #fff; }
+
+main {
+  max-width: 800px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+h1 { margin: 0 0 0.5rem; font-size: 1.8rem; }
+h2 { margin: 0 0 0.5rem; font-size: 1.25rem; color: var(--accent); }
+p { margin: 0.25rem 0; color: var(--muted); }
+
+a:focus-visible, .lang-btn:focus-visible {
+  outline: 3px solid #ffb400;
+  outline-offset: 2px;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 1.5rem; }
+  .site-nav { width: 100%; }
+}
