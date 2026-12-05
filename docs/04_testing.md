@@ -19,7 +19,7 @@ Only Chromium was tested. Firefox and Safari were not tested.
 | HTTPS for public URL | Pending deployment | 06_deployment.md |
 | Insecure http:// references in source | None | T-08 |
 | Input validation | No user input or forms on the site | src/index.html |
-| Secret handling | No keys, passwords or tokens in repository | Text search before tagging (see below) |
+| Secret handling | No keys, passwords or tokens in repository | Pattern scan of all text files on 2026-12-06 found only rule descriptions, no values |
 | Authentication | Not implemented (optional, not used) | submission.json has_auth=false |
 | Graceful failure | Page shows English fallback text without JavaScript | src/index.html |
 | Backup of source | Repository on GitHub plus local clone | git remote |
